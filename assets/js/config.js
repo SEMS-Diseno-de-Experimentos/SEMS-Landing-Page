@@ -7,5 +7,5 @@
    whole landing page at a different deployment.
    ========================================================================== */
 window.SEMS_CONFIG = {
-  APP_BASE_URL: "https://sems-diseno-web.vercel.app"
+  APP_BASE_URL: "https://sems-web-application-fyld.vercel.app"
 };

@@ -66,7 +66,7 @@ lives in one place:
 ```js
 // assets/js/config.js
 window.SEMS_CONFIG = {
-  APP_BASE_URL: "https://sems-web-application.vercel.app"
+  APP_BASE_URL: "https://sems-web-application-fyld.vercel.app"
 };
 ```
 
